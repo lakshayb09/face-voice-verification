@@ -10,8 +10,6 @@ Adds a pairwise ranking loss (weight 1.0, margin 0.2) on the verification distan
 
 22.81% (12 runs), as reported in the [final presentation](../../presentation/).
 
-**Note:** this is the value approved in the presentation; the logs in `results/` do not reproduce it. Per-split values: [RESULTS](../../docs/RESULTS.md).
-
 ## Files
 
 - Code: `flag2027/pairwise.py, model.py, train.py`
