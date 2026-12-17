@@ -1,0 +1,47 @@
+# Dataset, features and media: never commit
+/data/
+/train_set/
+/dev_set/
+/eval_set/
+*.csv
+*.npy
+*.npz
+*.wav
+*.flac
+*.mp3
+*.mp4
+*.jpg
+*.jpeg
+*.zip
+train_English.txt
+*_test.txt
+meta_file_*
+
+# Checkpoints and run outputs
+/runs/
+/submissions/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+*.log
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# Python, editors, OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

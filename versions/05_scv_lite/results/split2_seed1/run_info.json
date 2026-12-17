@@ -1,0 +1,9 @@
+{
+  "device": "cuda",
+  "torch_version": "2.6.0+cu124",
+  "resumed": false,
+  "runtime_seconds": 42.35441820000051,
+  "cross_split_duplicate_face_rows": 0,
+  "cross_split_duplicate_voice_rows": 0,
+  "peak_vram_allocated_mib": 73.6337890625
+}

@@ -1,0 +1,9 @@
+{
+  "last_epoch": 20,
+  "best": {
+    "epoch": 5,
+    "windowed_selection_eer_percent": 33.754565376186996,
+    "selection_window": 5
+  },
+  "stopped_early": true
+}

@@ -1,0 +1,14 @@
+{
+  "device": "cuda",
+  "torch_version": "2.6.0+cu124",
+  "cuda_version": "12.4",
+  "git_commit": "2d1ca6793b95e47c1c3e14ff484618a915bebd1e",
+  "git_working_tree_dirty": true,
+  "resumed": false,
+  "completed": true,
+  "runtime_seconds": 151.4508552999996,
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_total_vram_mib": 6140,
+  "peak_vram_allocated_mib": 36.99462890625,
+  "peak_vram_reserved_mib": 48.0
+}

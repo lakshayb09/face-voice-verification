@@ -1,0 +1,18 @@
+{
+  "device": "cuda",
+  "torch_version": "2.6.0+cu124",
+  "cuda_version": "12.4",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "cudnn_deterministic": true,
+  "deterministic_algorithms": true,
+  "cublas_workspace_config": ":4096:8",
+  "n_parameters": 615425,
+  "last_epoch": 39,
+  "best_epoch": 9,
+  "best_selection_eer_percent": 32.33009708737864,
+  "stopped_early": true,
+  "runtime_seconds": 16.924634200000582,
+  "peak_vram_allocated_mib": 247.78173828125,
+  "repo_git_head": "ref: refs/heads/flag2027-cross-modal-attention",
+  "script_sha256": "9b2099d0fbdb9dc2f49377d8a7b892a48d8fe7f5e047ab3111b186431127ebd5"
+}

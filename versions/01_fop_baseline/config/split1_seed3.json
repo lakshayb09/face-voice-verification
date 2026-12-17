@@ -1,0 +1,21 @@
+{
+  "seed": 3,
+  "split_seed": 1,
+  "local_pairs_seed": 1,
+  "val_fraction": 0.2,
+  "min_val_samples_per_speaker": 20,
+  "face_dim": 4096,
+  "voice_dim": 192,
+  "dim_embed": 128,
+  "mid_att_dim": 128,
+  "fusion": "gated",
+  "feature_normalization": "none",
+  "batch_size": 128,
+  "eval_batch_size": 512,
+  "learning_rate": 1e-05,
+  "weight_decay": 0.01,
+  "alpha": 2.0,
+  "max_epochs": 800,
+  "patience": 100,
+  "min_delta_percent": 0.05
+}
