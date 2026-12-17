@@ -8,7 +8,8 @@ Adds a pairwise ranking loss (weight 1.0, margin 0.2) on the verification distan
 
 ## Result
 
-22.81% (12 runs), as reported in the [final presentation](../../presentation/).
+22.81% (12 runs), as reported in the logs.
+
 
 ## Files
 
