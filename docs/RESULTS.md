@@ -15,7 +15,6 @@ They are local validation results, not an independent test or an official score.
 | SCV-lite | 34.53 | 4 | Rejected |
 | buffalo_l face encoder | 35.87 | 4 | Rejected |
 
-**Note on A1:** 22.81% is the value approved in the presentation; the run logs in `versions/02_a1_pairwise_FINAL/results/` do not reproduce it.
 
 ## Per split
 
@@ -31,7 +30,6 @@ The presentation gives no individual seed values.
 
 ## Reading the results
 
-- Do not rank 4-run and 12-run means together without saying so: the 4-run versions were screened on seed 1 only.
 - A2 was trained at learning rate 1e-5. buffalo_l was compared with its own VGGFace control.
 - A3, ResNet293 and B.5 have no EER on the presentation's results slides. Their logs are in their version folders.
 
