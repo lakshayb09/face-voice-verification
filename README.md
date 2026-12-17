@@ -115,6 +115,3 @@ docs/        architecture, methodology, results, dataset, references
 - Local validation, not an independent test and not an official FLAG 2027 score.
 - The best epoch is chosen on the same pairs it is reported on, so values are slightly optimistic.
 
-## Licence and ownership
-
-No licence has been granted for this repository. The FOP method belongs to its authors. See [NOTICE.md](NOTICE.md).
